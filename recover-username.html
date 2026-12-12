@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recover Username — Kovlin | Alisto Network PH</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">
+        <strong>KOVLIN</strong>
+        <span>Alisto Network PH &bull; Zero-Monitoring E2EE</span>
+      </a>
+      <nav>
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./delete-account.html">Delete Account</a>
+        <a href="./child-safety.html">Child Safety</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h1>Your Kovlin Username</h1>
+      <p class="muted">
+        We verify your registered email before displaying your username and close the temporary browser session immediately.
+      </p>
+      <div id="recoverStatus" class="status" hidden></div>
+      <div id="recoverBox" hidden style="display:flex;flex-direction:column;gap:12px;margin-top:4px;">
+        <div style="background:#080b10;border:1px solid var(--cyan);border-radius:10px;padding:16px;text-align:center;">
+          <div class="muted" style="margin-bottom:4px;">Sign in to Kovlin with</div>
+          <div id="recoveredUsername" style="font-size:24px;font-weight:700;color:var(--cyan);letter-spacing:0.5px;"></div>
+        </div>
+        <button id="copyUsernameBtn" type="button" style="background:var(--cyan);color:#061018;">
+          Copy Username
+        </button>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Alisto Network PH. Kovlin (<code>com.alistonetwork.kovlin</code>). Zero third-party trackers on this site.
+    </footer>
+  </div>
+  <script src="./recovery.js"></script>
+</body>
+</html>
