@@ -11,7 +11,7 @@
     <header>
       <a class="brand" href="./index.html">
         <strong>KOVLIN</strong>
-        <span>Alisto Network PH • Zero-Monitoring E2EE</span>
+        <span>Alisto Network PH &bull; Zero-Monitoring E2EE</span>
       </a>
       <nav>
         <a class="active" href="./index.html">Overview</a>
@@ -22,11 +22,89 @@
     </header>
 
     <section class="card">
-      <h1>Kovlin</h1>
-      <p>
-        Kovlin (<code>com.alistonetwork.kovlin</code>) is a cross-platform Android and Windows
-        end-to-end encrypted communication application built by <strong>Alisto Network PH</strong>.
-      </p>
+      <div class="hero-row">
+        <div class="kovlin-logo-wrap">
+          <svg viewBox="0 0 200 212" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kovlin">
+            <defs>
+              <linearGradient id="kvK" x1="76" y1="42" x2="148" y2="158" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#00E5FF"/>
+                <stop offset="55%" stop-color="#00B4FF"/>
+                <stop offset="100%" stop-color="#0077FF"/>
+              </linearGradient>
+              <linearGradient id="kvIn" x1="18" y1="100" x2="76" y2="100" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#0077FF"/>
+                <stop offset="65%" stop-color="#00E5FF"/>
+                <stop offset="100%" stop-color="#7DF9FF"/>
+              </linearGradient>
+              <linearGradient id="kvOut" x1="114" y1="100" x2="182" y2="100" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#7DF9FF"/>
+                <stop offset="40%" stop-color="#00E5FF"/>
+                <stop offset="100%" stop-color="#0077FF"/>
+              </linearGradient>
+              <filter id="kvGlow" x="-30%" y="-40%" width="160%" height="180%">
+                <feGaussianBlur stdDeviation="2.1" result="blur"/>
+                <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+              </filter>
+            </defs>
+            <rect class="kv-pillar" x="76" y="42" width="20" height="116" stroke="url(#kvK)" stroke-width="4.5" stroke-linejoin="miter"/>
+            <path class="kv-arms" d="M96 100 L126 42 H148 L114 100 L148 158 H126 L96 100 Z" stroke="url(#kvK)" stroke-width="4.5" stroke-linejoin="miter"/>
+            <path class="kv-lead" d="M18 100 H30 L35 87 L41 114 L47 82 L53 118 L59 86 L64 111 L68 100 H76" stroke="url(#kvIn)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="miter"/>
+            <path class="kv-surge kv-s1" d="M18 100 H30 L35 87 L41 114 L47 82 L53 118 L59 86 L64 111 L68 100 H76" stroke="#E0FFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="miter" filter="url(#kvGlow)"/>
+            <path class="kv-lead" d="M114 100 H124 L129 88 L135 113 L141 83 L147 117 L153 86 L159 111 L164 100 H182" stroke="url(#kvOut)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="miter"/>
+            <path class="kv-surge kv-s2" d="M114 100 H124 L129 88 L135 113 L141 83 L147 117 L153 86 L159 111 L164 100 H182" stroke="#E0FFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="miter" filter="url(#kvGlow)"/>
+            <circle class="kv-node" cx="76" cy="100" r="3.4" fill="#0B111E" stroke="#7DF9FF" stroke-width="2.2"/>
+            <circle class="kv-node" cx="114" cy="100" r="3.4" fill="#0B111E" stroke="#7DF9FF" stroke-width="2.2"/>
+            <text class="kv-wordmark" x="100" y="198" text-anchor="middle" fill="#F8FAFC">Kovlin</text>
+          </svg>
+        </div>
+        <div class="hero-copy">
+          <div class="badge-row">
+            <span class="badge">Latest Release v0.1.1</span>
+            <span class="badge ok">ECDH P-256 + AES-256-GCM + DTLS-SRTP</span>
+          </div>
+          <h1>Kovlin Direct Downloads</h1>
+          <p>
+            Cross-platform Android and Windows end-to-end encrypted messaging and calling built by
+            <strong>Alisto Network PH</strong> (<code>com.alistonetwork.kovlin</code>).
+          </p>
+        </div>
+      </div>
+
+      <div class="dl-grid">
+        <div class="dl-card">
+          <div class="dl-head">
+            <strong>Windows Desktop (v0.1.1)</strong>
+            <span class="dl-size">1.10 MB</span>
+          </div>
+          <p class="muted">Windows 10/11 (x64) NSIS Setup &bull; WebCrypto Hardware Keys &bull; WebRTC Calling &amp; Rooms</p>
+          <a class="dl-btn" href="https://github.com/AlistoNetworkPH/Kovlin/releases/latest/download/kovlin-windows-setup.exe">
+            Download Windows Setup (.exe)
+          </a>
+          <div class="sha-line">SHA-256: 3116ff3d326769e9f2f5a9a6c36a635461d9d8f47c781e6f3755cad214748fe2</div>
+          <div class="dl-meta">
+            <span>CI Run #48971052758 &bull; <a href="https://github.com/AlistoNetworkPH/Kovlin/releases/latest/download/kovlin-windows-setup.msi">Download MSI Package</a></span>
+          </div>
+        </div>
+
+        <div class="dl-card">
+          <div class="dl-head">
+            <strong>Android App (v0.1.1)</strong>
+            <span class="dl-size">57.75 MB</span>
+          </div>
+          <p class="muted">Android 8.0+ (API 26&ndash;36) &bull; Android Keystore E2EE &bull; WebRTC Calling &amp; Rooms</p>
+          <a class="dl-btn secondary" href="https://github.com/AlistoNetworkPH/Kovlin/releases/latest/download/kovlin-android.apk">
+            Download Android APK (.apk)
+          </a>
+          <div class="sha-line">SHA-256: 997e1be34f3587128889f0b1c9d64f8ab5ff2a016367ec82a9e37c2a79d7c1a2</div>
+          <div class="dl-meta">
+            <span>CI Run #48968270486 &bull; <a href="https://github.com/AlistoNetworkPH/Kovlin/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Zero-Monitoring Architecture</h2>
       <ul>
         <li><strong>Zero AI Bots &amp; Zero Cloud Recording:</strong> Messages and calls are encrypted client-side. No AI listeners, transcription bots, or server-side call recordings exist.</li>
         <li><strong>Hardware-Locked Sensors:</strong> Camera and microphone remain uninitialized until explicitly confirmed by the user.</li>
@@ -57,7 +135,7 @@
     </section>
 
     <footer>
-      &copy; 2026 Alisto Network PH. Kovlin (<code>com.alistonetwork.kovlin</code>). Zero third-party trackers on this site.
+      &copy; 2026 Alisto Network PH. Kovlin (<code>com.alistonetwork.kovlin</code>) &bull; Release v0.1.1. Zero third-party trackers on this site.
     </footer>
   </div>
 </body>
