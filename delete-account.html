@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account — Kovlin | Alisto Network PH</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">
+        <strong>KOVLIN</strong>
+        <span>Alisto Network PH • Zero-Monitoring E2EE</span>
+      </a>
+      <nav>
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a class="active" href="./delete-account.html">Delete Account</a>
+        <a href="./child-safety.html">Child Safety</a>
+      </nav>
+    </header>
+
+    <section class="card warn">
+      <h1>Delete Your Kovlin Account</h1>
+      <p class="muted">App: Kovlin (<code>com.alistonetwork.kovlin</code>) &bull; Developer: Alisto Network PH</p>
+      <p>
+        This action is <strong>permanent and immediate</strong>. Signing in and confirming below invokes
+        our verified server-side deletion endpoint and permanently deletes:
+      </p>
+      <ul>
+        <li>Your Supabase authentication account and email address</li>
+        <li>Your Kovlin profile (display name, organization badge, plan metadata)</li>
+        <li>All registered Android and Windows device public keys &amp; prekey bundles</li>
+        <li>Your block lists and server-side delivery receipts</li>
+      </ul>
+      <p class="muted">
+        Note: Because Kovlin is end-to-end encrypted, messages already decrypted and stored locally on
+        another recipient's physical device cannot be remotely wiped from that third-party device.
+      </p>
+    </section>
+
+    <section class="card danger">
+      <h2>Self-Service Permanent Deletion</h2>
+      <form id="deleteForm" style="display:flex;flex-direction:column;gap:12px;">
+        <div class="field">
+          <label for="email">Kovlin Account Email</label>
+          <input id="email" type="email" required autocomplete="email" placeholder="you@domain.com" />
+        </div>
+        <div class="field">
+          <label for="password">Account Password</label>
+          <input id="password" type="password" required minlength="8" autocomplete="current-password" placeholder="••••••••" />
+        </div>
+        <div class="field">
+          <label for="confirmText">Type <code>DELETE</code> to confirm permanent erasure</label>
+          <input id="confirmText" type="text" required placeholder="DELETE" />
+        </div>
+        <div id="statusBox" class="status" hidden></div>
+        <button type="submit" id="submitBtn" class="btn-danger">Permanently Delete My Kovlin Account</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Need Manual Assistance?</h2>
+      <p>
+        If you no longer have access to your password, email
+        <a href="mailto:alistonetworkph@gmail.com">alistonetworkph@gmail.com</a> from your registered
+        address with the subject <code>Kovlin Account Deletion Request</code>. Verified requests are
+        completed within 7 days.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Alisto Network PH. Kovlin Account Deletion Portal.
+    </footer>
+  </div>
+  <script src="./delete-account.js"></script>
+</body>
+</html>

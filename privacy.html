@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Kovlin | Alisto Network PH</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">
+        <strong>KOVLIN</strong>
+        <span>Alisto Network PH • Zero-Monitoring E2EE</span>
+      </a>
+      <nav>
+        <a href="./index.html">Overview</a>
+        <a class="active" href="./privacy.html">Privacy Policy</a>
+        <a href="./delete-account.html">Delete Account</a>
+        <a href="./child-safety.html">Child Safety</a>
+      </nav>
+    </header>
+
+    <article class="card">
+      <h1>Kovlin Privacy Policy</h1>
+      <p class="muted">Effective Date: December 12, 2026 &bull; Developer: Alisto Network PH &bull; Package ID: <code>com.alistonetwork.kovlin</code></p>
+
+      <h2>1. Core Zero-Monitoring Mandate</h2>
+      <p>
+        Kovlin is engineered so that Alisto Network PH cannot read your messages, listen to your calls,
+        or sell behavioral profiles. Private cryptographic keys are generated and stored exclusively on
+        your device (Android Keystore / Windows WebCrypto) and are never transmitted to our servers.
+      </p>
+
+      <h2>2. Data We Collect</h2>
+      <ul>
+        <li><strong>Account Credentials:</strong> Email address and hashed authentication credentials managed via Supabase Auth.</li>
+        <li><strong>Profile Fields:</strong> Display name, optional organization name, plan tier, and optional avatar URL.</li>
+        <li><strong>Device Public Keys:</strong> Device UUID, platform label (Android/Windows), public identity key, and public prekey bundle required to establish end-to-end encrypted sessions.</li>
+        <li><strong>Encrypted Relay Payloads:</strong> End-to-end encrypted ciphertext blobs and minimal routing metadata (sender/recipient IDs and timestamps) required to deliver messages between authenticated devices.</li>
+      </ul>
+
+      <h2>3. Data We Never Collect or Store</h2>
+      <ul>
+        <li>Plaintext message contents, decrypted media, or private encryption keys.</li>
+        <li>Cloud call recordings, audio transcripts, or AI training datasets.</li>
+        <li>Background location or location history. Optional foreground location sharing is OFF by default and transmitted ephemerally only during an active call when explicitly toggled on by the user.</li>
+        <li>Unprompted camera or microphone feeds. Hardware sensors stay uninitialized in the pre-call lobby unless explicitly enabled.</li>
+      </ul>
+
+      <h2>4. Advertising &amp; Paid Plans</h2>
+      <p>
+        Kovlin Free displays minimal, non-personalized contextual ad slots (&le;12% viewport footprint)
+        with zero cross-app tracking or behavioral profiling. Pro and Organization plans are completely ad-free.
+      </p>
+
+      <h2>5. Infrastructure &amp; Third-Party Processors</h2>
+      <p>
+        Authentication, Row-Level-Security (RLS) protected metadata storage, and encrypted relay transport
+        are hosted on Supabase (ap-southeast-1 region) over TLS/HTTPS and WSS. We do not sell or rent user data.
+      </p>
+
+      <h2>6. Account Deletion &amp; Data Retention</h2>
+      <p>
+        You may permanently delete your account at any time inside the Kovlin app or via our self-service
+        <a href="./delete-account.html">Account Deletion page</a>. Deletion executes immediately via
+        database cascade, permanently removing your authentication record, profile, registered device keys,
+        block lists, and delivery receipts.
+      </p>
+
+      <h2>7. User Rights &amp; Contact</h2>
+      <p>
+        In accordance with the Philippine Data Privacy Act of 2012 (Republic Act No. 10173) and applicable
+        international privacy laws, you may request access, correction, or erasure of your account data
+        by contacting <a href="mailto:alistonetworkph@gmail.com">alistonetworkph@gmail.com</a>.
+      </p>
+    </article>
+
+    <footer>
+      &copy; 2026 Alisto Network PH. Kovlin Privacy Policy.
+    </footer>
+  </div>
+</body>
+</html>
